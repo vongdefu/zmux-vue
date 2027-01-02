@@ -1,58 +1,38 @@
 [
   {
-    "id": "1982383224",
-    "name": "百首良曲|刷（抄）作业必备燃曲",
-    "cover": "https://p2.music.126.net/nYGeFaahwU6M70AWWQqQKg==/109951164856855132.jpg"
-  },
-  {
-    "id": "368529707",
-    "name": "前奏直接秒杀的纯音乐",
-    "cover": "https://p2.music.126.net/Y3rXiAWKw75VUjvMBQsxUA==/1424967077460786.jpg"
-  },
-  {
-    "id": "988690134",
-    "name": "经典老歌，久听不厌",
-    "cover": "https://p2.music.126.net/VFd5cboNTbnYsWZ5DBn9bg==/18953381440004340.jpg"
-  },
-  {
-    "id": "3001035934",
-    "name": "国风新潮大赏 | 歌声岂合世间闻",
-    "cover": "https://p2.music.126.net/6lhQ6jqPaBfsRdOJEgeiYw==/109951168239184663.jpg"
-  },
-  {
     "id": "490158454",
     "name": "电影慰时光 | 华语怀旧文艺片精选",
-    "cover": "https://p2.music.126.net/Dn8SeEUr-7--FlrZ-LKVAw==/18601537720555575.jpg"
-  },
-  {
-    "id": "117377955",
-    "name": "【欧美男团】秒杀耳朵系列",
-    "cover": "https://p2.music.126.net/FJAxNkFoq3dGiS9tz_bGgQ==/3405187512421439.jpg"
+    "cover": "https://p1.music.126.net/Dn8SeEUr-7--FlrZ-LKVAw==/18601537720555575.jpg"
   },
   {
     "id": "306397077",
     "name": "2026s心跳节拍｜甜酷自信的派对电流",
-    "cover": "https://p2.music.126.net/tvSSd2lSS8UvQLBdC-0nxg==/109951172787046721.jpg"
+    "cover": "https://p1.music.126.net/tvSSd2lSS8UvQLBdC-0nxg==/109951172787046721.jpg"
+  },
+  {
+    "id": "360062344",
+    "name": "世界上很好听的纯音乐（经典不朽）",
+    "cover": "https://p1.music.126.net/92NWlGo76ha-if-WMK3vCg==/1410673428769729.jpg"
   },
   {
     "id": "4887974807",
     "name": "青春的记忆|九十年代最好听的100首歌",
-    "cover": "https://p2.music.126.net/WvycJs_TU3RnbPGv6AUHFg==/109951164754514726.jpg"
+    "cover": "https://p1.music.126.net/WvycJs_TU3RnbPGv6AUHFg==/109951164754514726.jpg"
   },
   {
-    "id": "316223640",
-    "name": "电子·中国风 I 感受角徵宫商的荡气回肠",
-    "cover": "https://p2.music.126.net/6imPsFlxX3iXwK_2TZGuQA==/109951164854408532.jpg"
+    "id": "117377955",
+    "name": "【欧美男团】秒杀耳朵系列",
+    "cover": "https://p1.music.126.net/FJAxNkFoq3dGiS9tz_bGgQ==/3405187512421439.jpg"
   },
   {
-    "id": "310970433",
-    "name": "【旋律控】超级好听的欧美良曲",
-    "cover": "https://p2.music.126.net/2MsstS-M9w5-li0aRy3sUQ==/1380986606815861.jpg"
+    "id": "1982383224",
+    "name": "百首良曲|刷（抄）作业必备燃曲",
+    "cover": "https://p1.music.126.net/nYGeFaahwU6M70AWWQqQKg==/109951164856855132.jpg"
   },
   {
     "id": "2153548870",
     "name": "超好听的神仙翻唱",
-    "cover": "https://p2.music.126.net/lRE0QHTUkA_DxlB14uzSqg==/109951164207703933.jpg"
+    "cover": "https://p1.music.126.net/lRE0QHTUkA_DxlB14uzSqg==/109951164207703933.jpg"
   },
   {
     "id": "37432514",
@@ -60,9 +40,19 @@
     "cover": "https://p2.music.126.net/mQy3lRj6YJ0TW3fM9v85YA==/6643249256145165.jpg"
   },
   {
-    "id": "360062344",
-    "name": "世界上很好听的纯音乐（经典不朽）",
-    "cover": "https://p2.music.126.net/92NWlGo76ha-if-WMK3vCg==/1410673428769729.jpg"
+    "id": "310970433",
+    "name": "【旋律控】超级好听的欧美良曲",
+    "cover": "https://p2.music.126.net/2MsstS-M9w5-li0aRy3sUQ==/1380986606815861.jpg"
+  },
+  {
+    "id": "3001035934",
+    "name": "国风新潮大赏 | 歌声岂合世间闻",
+    "cover": "https://p2.music.126.net/6lhQ6jqPaBfsRdOJEgeiYw==/109951168239184663.jpg"
+  },
+  {
+    "id": "988690134",
+    "name": "经典老歌，久听不厌",
+    "cover": "https://p2.music.126.net/VFd5cboNTbnYsWZ5DBn9bg==/18953381440004340.jpg"
   },
   {
     "id": "111221399",
@@ -70,129 +60,139 @@
     "cover": "https://p2.music.126.net/tqLJn-RnpIODwSX9UHQvzQ==/109951164869080240.jpg"
   },
   {
-    "id": "18393877638",
-    "name": "低噪工作间｜柔和不抢耳，维持长久专注状态",
-    "cover": "https://p1.music.126.net/AxH7REtiQX0k2JTRkidR9g==/109951173976250780.jpg"
+    "id": "368529707",
+    "name": "前奏直接秒杀的纯音乐",
+    "cover": "https://p2.music.126.net/Y3rXiAWKw75VUjvMBQsxUA==/1424967077460786.jpg"
   },
   {
-    "id": "18182421892",
-    "name": "【ACG】终末地 | 帝江号行动电台",
-    "cover": "https://p1.music.126.net/tlwAlm7vTcN3gRD0pZOB3Q==/109951173739941496.jpg"
+    "id": "316223640",
+    "name": "电子·中国风 I 感受角徵宫商的荡气回肠",
+    "cover": "https://p2.music.126.net/6imPsFlxX3iXwK_2TZGuQA==/109951164854408532.jpg"
   },
   {
-    "id": "18018751935",
-    "name": "美学纯音｜旷野雾境 寻找独属于自己的平静",
-    "cover": "https://p1.music.126.net/0CGurcZhHa0328TM2RWZkQ==/109951173869262401.jpg"
+    "id": "18647734186",
+    "name": "许飞新专&20周年演唱会歌单",
+    "cover": "https://p2.music.126.net/5PqKphWPohMe391DQqdUYw==/109951174365645693.jpg"
   },
   {
-    "id": "18525938977",
-    "name": "今天别内耗｜融合爵士 像纽约一样清新",
-    "cover": "https://p1.music.126.net/UhjFeSiXMe1mdlju6MCOog==/109951174173234637.jpg"
+    "id": "18610886601",
+    "name": "今晚不准提前散场｜霓虹Disco",
+    "cover": "https://p2.music.126.net/dyoB0DZXTYxa2HZi4qJ19A==/109951174306423577.jpg"
   },
   {
-    "id": "17714655596",
-    "name": "【治愈系】如果你也喜欢四季为主题的纯音乐",
-    "cover": "https://p1.music.126.net/y2l5EJpyzGC43ezzT3Luwg==/109951172663961357.jpg"
+    "id": "17913149295",
+    "name": "蓝调•爵士 | 丝滑醇厚的旋律缓缓上头",
+    "cover": "https://p2.music.126.net/_M_ktHUUxoDl8kbYsBWgvg==/109951174032660324.jpg"
   },
   {
-    "id": "18071600234",
-    "name": "「雨核/绿意的城市在雨里呼吸」",
-    "cover": "https://p1.music.126.net/pvQPiY2IamQgzRNY1ggJGQ==/109951173421894907.jpg"
+    "id": "17422274163",
+    "name": "车载欧美嗨歌｜拒绝瞌睡，一键提神醒脑",
+    "cover": "https://p2.music.126.net/O_aCPAKY55umJNRV8J9p4A==/109951172295015603.jpg"
   },
   {
-    "id": "17971788097",
-    "name": "打游戏必备| 感受这场听觉盛宴!",
-    "cover": "https://p1.music.126.net/VovYhJ0p2V8qA-UllWSKOQ==/109951174091916182.jpg"
+    "id": "18512323217",
+    "name": "欧美R&B | 随节奏缓缓沦陷旋律",
+    "cover": "https://p2.music.126.net/lZBFki7ZDNRiHt67nzGiGg==/109951174149851224.jpg"
   },
   {
-    "id": "8569299596",
-    "name": "车载Phonk专属，狂嗨不犯困极致低音享受",
-    "cover": "https://p1.music.126.net/MbQm6sNJpVCv6UPYZhCqGA==/109951174251384336.jpg"
+    "id": "18580630818",
+    "name": "旋律说唱 | 节奏缓缓绕过小花园",
+    "cover": "https://p2.music.126.net/0kKs7tbH1k4HhmfeIIiT2A==/109951174259203466.jpg"
   },
   {
-    "id": "18559918375",
-    "name": "「韩系旋律」欢迎来到首尔频道",
-    "cover": "https://p1.music.126.net/EotfHx5wzKBLUumzIJBwqg==/109951174230694647.jpg"
+    "id": "13924842902",
+    "name": "鸣潮先约电台个人向收录合集",
+    "cover": "https://p2.music.126.net/Tb0fTorn35hLL2rZQzZkSQ==/109951172713835216.jpg"
   },
   {
-    "id": "17852076713",
-    "name": "【美式说唱】太平洋沿岸Hip-Hop",
-    "cover": "https://p1.music.126.net/w7J76ZgDM7-nJwdxKpljCA==/109951172935283729.jpg"
+    "id": "18496132856",
+    "name": "Funk 飙车系列 | 请把驾驶座让给我",
+    "cover": "https://p2.music.126.net/W8jE6rR3mjYXZrHw5MFxwA==/109951174124637897.jpg"
   },
   {
-    "id": "18352717083",
-    "name": "低保真Lo-Fi｜我想回家睡觉做个长梦.",
-    "cover": "https://p1.music.126.net/LREO9lGKltLH2i52FG8aRQ==/109951173892087518.jpg"
+    "id": "18469437677",
+    "name": "『车载电音』驾驶慎入| 症状超速",
+    "cover": "https://p2.music.126.net/TlYdp7I3GdOPEZnLtIN0uQ==/109951174232816883.jpg"
   },
   {
-    "id": "17893150053",
-    "name": "Tipsy｜Techno｜电子迷幻｜耳机里的微醺",
-    "cover": "https://p1.music.126.net/Rsdq_rxoU8xP0olkzTn7uA==/109951173871127256.jpg"
+    "id": "18509695619",
+    "name": "【高质 Funk】高燃電子腺素即刻力挽狂澜",
+    "cover": "https://p2.music.126.net/WWIfwU8VK94TtNT-HJsAsQ==/109951174145189751.jpg"
   },
   {
-    "id": "17552715181",
-    "name": "「Ambient氛围音乐」: 迷离梦境 孤独成瘾",
-    "cover": "https://p1.music.126.net/zJAhuyJq_0T5DXYz5bZBBQ==/109951172751658265.jpg"
+    "id": "17379780117",
+    "name": "R&B灵魂乐｜在昏暖卧室里慢享慵懒时光",
+    "cover": "https://p2.music.126.net/qykmxuOPA_siItdj3V1Q3g==/109951172250927090.jpg"
   },
   {
-    "id": "18398882158",
-    "name": "Kpop｜从首尔到凌晨的心动频率",
-    "cover": "https://p1.music.126.net/3kDjknkL5os5AhYXNC6NgQ==/109951173973362470.jpg"
+    "id": "18541669670",
+    "name": "开往无人的公路｜Indie独行氛围感BGM",
+    "cover": "https://p2.music.126.net/8KlRjLrp9ToxmGeeARxTrQ==/109951174197248698.jpg"
   },
   {
-    "id": "17969624290",
-    "name": "纯音乐/生命力/学习工作听/放松心情/英文歌",
-    "cover": "https://p1.music.126.net/2Em9jkjO6s-sXXDcLq6htQ==/109951173999089479.jpg"
+    "id": "17766041290",
+    "name": "「鸣潮」优质游戏内外音乐人声",
+    "cover": "https://p2.music.126.net/OejlLFuZNisQounjCCiwkg==/109951174385902146.jpg"
   },
   {
-    "id": "18506887382",
-    "name": "那年晚风藏着未说完的话",
-    "cover": "https://p1.music.126.net/_0jTcw-kuAcrOXOVkamtIQ==/109951174178765590.jpg"
+    "id": "18541883236",
+    "name": "【古风唯美】一场大雨划过我的眼睛",
+    "cover": "https://p2.music.126.net/2mtx68-yQ20ie6xE566TpQ==/109951174197628329.jpg"
   },
   {
-    "id": "18505644975",
-    "name": "超燃节奏Phonk | 精神氮泵游戏 猛攻小曲",
-    "cover": "https://p1.music.126.net/YiH7M-Hg17b1p3YHzTXagQ==/109951174139397727.jpg"
+    "id": "18536104228",
+    "name": "劲歌夜狂热：踩在光影上的节拍",
+    "cover": "https://p2.music.126.net/i-y4mIjbIimHLEV_9fSohw==/109951174190454658.jpg"
   },
   {
-    "id": "13774542724",
-    "name": "动感音乐|健身燃脂|跑车健身|EDM",
-    "cover": "https://p1.music.126.net/jMALf4tVX-_nzHBo9o27ZA==/109951172633280210.jpg"
+    "id": "18607538626",
+    "name": "【驾驶Phonk硬核】極致压迫感 高燃硬核",
+    "cover": "https://p2.music.126.net/NdX_VGCwoqa9ZTSAr2DVKg==/109951174300606807.jpg"
   },
   {
-    "id": "17714855071",
-    "name": "中文说唱狠货 | 顶级腔调和超正vibe",
-    "cover": "https://p1.music.126.net/dABJ07zya418stndv4Z5Bg==/109951174254739299.jpg"
+    "id": "18599972893",
+    "name": "全球播放量最高的50首欧美金曲",
+    "cover": "https://p2.music.126.net/-gdiunhDOya8vETk3J37ZA==/109951174289338832.jpg"
   },
   {
-    "id": "8307422438",
-    "name": "车载Phonk精选，硬曲一到油门到底【驾驶】",
-    "cover": "https://p1.music.126.net/oxy94OTAXG_Q3o8BL4E0dA==/109951174250621985.jpg"
+    "id": "18379529906",
+    "name": "深夜|写作业|睡觉 \"醒亦如梦 覆亦无眠\"",
+    "cover": "https://p2.music.126.net/7aK-UDy7aWHBd9SNZW60-w==/109951173965960908.jpg"
   },
   {
-    "id": "13595706087",
-    "name": "低谷时听|积极向上的歌",
-    "cover": "https://p1.music.126.net/zcjHNVfVa2VE2ip9FYrxAw==/109951174016201252.jpg"
+    "id": "18598904234",
+    "name": "流行金曲 | 千禧回响 华语乐坛巅峰经典歌曲",
+    "cover": "https://p2.music.126.net/UL2QHWljv61vISL3RfaB0g==/109951174288277689.jpg"
   },
   {
-    "id": "18480969427",
-    "name": "秋日逃离 | 藏在街头的 Lo-fi 咖啡馆",
-    "cover": "https://p1.music.126.net/GAfMpmsPAdZq-53WS6GqpA==/109951174100331187.jpg"
+    "id": "18552856930",
+    "name": "车载必备｜高速必备Funk舞曲【驾驶精选】",
+    "cover": "https://p2.music.126.net/98i2qFmRPR7GN6jLC6K6-w==/109951174214949116.jpg"
   },
   {
-    "id": "13497364462",
-    "name": "无限流｜灵感｜命运交叠",
-    "cover": "https://p1.music.126.net/kN2WpFYfNieMHS_gm-KoVQ==/109951170649769169.jpg"
+    "id": "18054021970",
+    "name": "顶级PHONK｜声音拉满，感受内心",
+    "cover": "https://p2.music.126.net/HmtMyK3tD1TlZNwV-0-waQ==/109951174174514382.jpg"
   },
   {
-    "id": "18243248626",
-    "name": "INFJ型人格｜以柔软内核消解世俗尖锐",
-    "cover": "https://p1.music.126.net/rvCAJXXUrwzrrIN0edEjGw==/109951173729764216.jpg"
+    "id": "18618333678",
+    "name": "一剑封心：我的摆烂侠客之旅",
+    "cover": "https://p2.music.126.net/bYqAtFKwhcwNSlzKWYd-2g==/109951174318799030.jpg"
   },
   {
-    "id": "8521521747",
-    "name": "Funk车载精选 | 神曲一响起,油门踩到底",
-    "cover": "https://p1.music.126.net/qop_zg0EZC4e2A7UbUA18w==/109951174251412492.jpg"
+    "id": "18463846061",
+    "name": "「在路上」此刻，世界在我的挡风玻璃里",
+    "cover": "https://p2.music.126.net/_q3q6MHYC0QC8-9YAlKEhA==/109951174071514781.jpg"
+  },
+  {
+    "id": "18572463860",
+    "name": "我们都没有错只是吹熄了承诺【忧郁】",
+    "cover": "https://p2.music.126.net/LDXMbZKkix6unCJz_wbLow==/109951174245548157.jpg"
+  },
+  {
+    "id": "18610478821",
+    "name": "千禧Y2K｜把翻盖手机里的夏天重新接通",
+    "cover": "https://p2.music.126.net/K3zeTmceodbZxWm_rs1diw==/109951174306078895.jpg"
   },
   {
     "id": "18512323217",
@@ -202,27 +202,32 @@
   {
     "id": "18107455612",
     "name": "纯治愈音乐（含文字和灵感手书）",
-    "cover": "https://p1.music.126.net/trER4n6vM5N7mHwS7daq3Q==/109951173486644862.jpg"
+    "cover": "https://p2.music.126.net/trER4n6vM5N7mHwS7daq3Q==/109951173486644862.jpg"
   },
   {
     "id": "18559002730",
     "name": "小狗妹你到底还藏了多少好歌！许飞生日快乐",
-    "cover": "https://p1.music.126.net/EP_x99MPhcsM3X0ywzGTDA==/109951174264417810.jpg"
+    "cover": "https://p2.music.126.net/EP_x99MPhcsM3X0ywzGTDA==/109951174264417810.jpg"
   },
   {
     "id": "18596011806",
     "name": "打游戏必备｜超燃沉浸式节奏Bgm",
-    "cover": "https://p1.music.126.net/7qaziLr8I2wBFh6n2Wt4Ig==/109951174357557863.jpg"
+    "cover": "https://p2.music.126.net/7qaziLr8I2wBFh6n2Wt4Ig==/109951174357557863.jpg"
   },
   {
     "id": "18480969427",
     "name": "秋日逃离 | 藏在街头的 Lo-fi 咖啡馆",
-    "cover": "https://p1.music.126.net/GAfMpmsPAdZq-53WS6GqpA==/109951174100331187.jpg"
+    "cover": "https://p2.music.126.net/GAfMpmsPAdZq-53WS6GqpA==/109951174100331187.jpg"
+  },
+  {
+    "id": "18610886601",
+    "name": "今晚不准提前散场｜霓虹Disco",
+    "cover": "https://p1.music.126.net/dyoB0DZXTYxa2HZi4qJ19A==/109951174306423577.jpg"
   },
   {
     "id": "18553058060",
     "name": "嘴上不在意，心里却画地为牢｜秋冬系慢歌",
-    "cover": "https://p1.music.126.net/oG5IdfSzOqRaPO50YM9IQQ==/109951174225677359.jpg"
+    "cover": "https://p2.music.126.net/oG5IdfSzOqRaPO50YM9IQQ==/109951174225677359.jpg"
   },
   {
     "id": "18465420858",
@@ -235,24 +240,24 @@
     "cover": "https://p2.music.126.net/6_2DTXbgcw10WDQ_oYuG-g==/109951174354822228.jpg"
   },
   {
-    "id": "18584283362",
-    "name": "【PHONK】强劲鼓点｜耳机里的听觉盛宴",
-    "cover": "https://p2.music.126.net/kCM20QfQudVBWW45ZnBI_w==/109951174264957813.jpg"
-  },
-  {
     "id": "26467411",
     "name": "那些你熟悉却又不知道名字的轻音乐",
-    "cover": "https://p1.music.126.net/8fQ9jzTJnMweLNm7VoyPSw==/6623458045881301.jpg"
+    "cover": "https://p2.music.126.net/8fQ9jzTJnMweLNm7VoyPSw==/6623458045881301.jpg"
   },
   {
     "id": "18572463860",
     "name": "我们都没有错只是吹熄了承诺【忧郁】",
-    "cover": "https://p2.music.126.net/LDXMbZKkix6unCJz_wbLow==/109951174245548157.jpg"
+    "cover": "https://p1.music.126.net/LDXMbZKkix6unCJz_wbLow==/109951174245548157.jpg"
   },
   {
     "id": "18505644975",
     "name": "超燃节奏Phonk | 精神氮泵游戏 猛攻小曲",
     "cover": "https://p1.music.126.net/YiH7M-Hg17b1p3YHzTXagQ==/109951174139397727.jpg"
+  },
+  {
+    "id": "17766041290",
+    "name": "「鸣潮」优质游戏内外音乐人声",
+    "cover": "https://p1.music.126.net/OejlLFuZNisQounjCCiwkg==/109951174385902146.jpg"
   },
   {
     "id": "18516805934",
@@ -265,24 +270,14 @@
     "cover": "https://p1.music.126.net/S9EB9WYtPbQjvyUvRWj0Pg==/109951172608481760.jpg"
   },
   {
-    "id": "18610714444",
-    "name": "Y2K欧美｜那年我们都在偷偷背英文歌词",
-    "cover": "https://p2.music.126.net/Hzbb9wwLjTr6y93Ojv3zLg==/109951174306150798.jpg"
-  },
-  {
-    "id": "18610886601",
-    "name": "今晚不准提前散场｜霓虹Disco",
-    "cover": "https://p1.music.126.net/dyoB0DZXTYxa2HZi4qJ19A==/109951174306423577.jpg"
-  },
-  {
     "id": "18536104228",
     "name": "劲歌夜狂热：踩在光影上的节拍",
-    "cover": "https://p2.music.126.net/i-y4mIjbIimHLEV_9fSohw==/109951174190454658.jpg"
+    "cover": "https://p1.music.126.net/i-y4mIjbIimHLEV_9fSohw==/109951174190454658.jpg"
   },
   {
-    "id": "17766041290",
-    "name": "「鸣潮」优质游戏内外音乐人声",
-    "cover": "https://p1.music.126.net/OejlLFuZNisQounjCCiwkg==/109951174385902146.jpg"
+    "id": "18610714444",
+    "name": "Y2K欧美｜那年我们都在偷偷背英文歌词",
+    "cover": "https://p1.music.126.net/Hzbb9wwLjTr6y93Ojv3zLg==/109951174306150798.jpg"
   },
   {
     "id": "18656659578",
@@ -290,24 +285,19 @@
     "cover": "https://p1.music.126.net/KqxIqaKx3CB886td8TM2MQ==/109951174380139649.jpg"
   },
   {
-    "id": "18455389310",
-    "name": "连麻swimming | 用独特声线唱出破碎的情绪",
-    "cover": "https://p2.music.126.net/u6frmV7ZsnF53Odw1LBB0A==/109951174081277182.jpg"
-  },
-  {
     "id": "18315260077",
     "name": "韩系R&B——窗外的雨痕像你心里的泪",
-    "cover": "https://p2.music.126.net/yHV3J-oYwolXhHVjTLT0kg==/109951174112654224.jpg"
+    "cover": "https://p1.music.126.net/yHV3J-oYwolXhHVjTLT0kg==/109951174112654224.jpg"
   },
   {
     "id": "17867540093",
     "name": "轻音乐/我生命里那磅礴的绿 终成哗然的春",
-    "cover": "https://p2.music.126.net/Lc27gYzv2eaVlMJlYVoM0w==/109951172975407197.jpg"
+    "cover": "https://p1.music.126.net/Lc27gYzv2eaVlMJlYVoM0w==/109951172975407197.jpg"
   },
   {
-    "id": "18496132856",
-    "name": "Funk 飙车系列 | 请把驾驶座让给我",
-    "cover": "https://p1.music.126.net/W8jE6rR3mjYXZrHw5MFxwA==/109951174124637897.jpg"
+    "id": "17941198854",
+    "name": "「蓝调」-蓝是永不褪色的诗",
+    "cover": "https://p1.music.126.net/_Xp-3B55IKj1RfkxnsTVEQ==/109951174261778165.jpg"
   },
   {
     "id": "18377920059",
@@ -315,14 +305,14 @@
     "cover": "https://p1.music.126.net/Zb7-Q7dtRbMc_h3BRHlxaA==/109951173933410393.jpg"
   },
   {
+    "id": "18552399141",
+    "name": "冬序暖调・松弛 R&B 精选通勤・工作・化妆",
+    "cover": "https://p2.music.126.net/GZXdvK6TSnhKwJWZBm851w==/109951174214654650.jpg"
+  },
+  {
     "id": "17919701802",
     "name": "情绪压缩包-ヰ（异）世界情绪（更新中",
     "cover": "https://p2.music.126.net/w-9DHQuM970xyGhQ_rXkgg==/109951173692453831.jpg"
-  },
-  {
-    "id": "17941198854",
-    "name": "「蓝调」-蓝是永不褪色的诗",
-    "cover": "https://p2.music.126.net/_Xp-3B55IKj1RfkxnsTVEQ==/109951174261778165.jpg"
   },
   {
     "id": "14343553499",
@@ -330,14 +320,19 @@
     "cover": "https://p2.music.126.net/7TKSUgDY87mtPUBCp7MFmw==/109951172607642948.jpg"
   },
   {
-    "id": "18588355378",
-    "name": "经典老歌｜回忆杀 陪伴90后青春的流行歌曲",
-    "cover": "https://p2.music.126.net/tFPgeGvY4UhZWDg773bwfA==/109951174270681923.jpg"
+    "id": "18584283362",
+    "name": "【PHONK】强劲鼓点｜耳机里的听觉盛宴",
+    "cover": "https://p1.music.126.net/kCM20QfQudVBWW45ZnBI_w==/109951174264957813.jpg"
   },
   {
-    "id": "18352717083",
-    "name": "低保真Lo-Fi｜我想回家睡觉做个长梦.",
-    "cover": "https://p2.music.126.net/LREO9lGKltLH2i52FG8aRQ==/109951173892087518.jpg"
+    "id": "18631978237",
+    "name": "日摇｜独属于都市少年的J-Rock独白",
+    "cover": "https://p1.music.126.net/7ntA7A_wcQNcH0Fnz_NKww==/109951174345697135.jpg"
+  },
+  {
+    "id": "18588355378",
+    "name": "经典老歌｜回忆杀 陪伴90后青春的流行歌曲",
+    "cover": "https://p1.music.126.net/tFPgeGvY4UhZWDg773bwfA==/109951174270681923.jpg"
   },
   {
     "id": "18587471158",
@@ -345,54 +340,9 @@
     "cover": "https://p2.music.126.net/43-X9VWIgyJMrgg_SXoG5g==/109951174269972420.jpg"
   },
   {
-    "id": "18618851379",
-    "name": "【推荐Phonk】引擎轰鸣节拍，速度燃起",
-    "cover": "https://p1.music.126.net/KyclKQS80PmWsd65wNI0hA==/109951174319385568.jpg"
-  },
-  {
-    "id": "18695179216",
-    "name": "增强磁场高能量显化好运歌单",
-    "cover": "https://p2.music.126.net/03bfcHi6Bl2CK7msdBx8AQ==/109951172035865953.jpg"
-  },
-  {
-    "id": "18469437677",
-    "name": "『车载电音』驾驶慎入| 症状超速",
-    "cover": "https://p1.music.126.net/TlYdp7I3GdOPEZnLtIN0uQ==/109951174232816883.jpg"
-  },
-  {
-    "id": "18552643542",
-    "name": "Phonk/Funk专属 | 深浩室律动·氛围深潜",
-    "cover": "https://p1.music.126.net/wiTBKjXr1f-q3oke66rthg==/109951174214613497.jpg"
-  },
-  {
-    "id": "7641135213",
-    "name": "燃向『写作业/刷题/运动』可以听的歌曲",
-    "cover": "https://p1.music.126.net/8HTf_JVE_Bw8AMS_-Wt1yw==/109951172467391583.jpg"
-  },
-  {
-    "id": "17399268201",
-    "name": "戴上耳机『用日系旋律|逃离这个世界吧~』",
-    "cover": "https://p1.music.126.net/WzK1DGOjKRphxROW9JAOJw==/109951172761610964.jpg"
-  },
-  {
-    "id": "18668184280",
-    "name": "欧美电台 诉说人间浪漫私语",
-    "cover": "https://p2.music.126.net/H8Sicw836TuetjIJyMS6-A==/109951174402141865.jpg"
-  },
-  {
-    "id": "17382597107",
-    "name": "中文痛苦说唱天才SASIOVERLXRD的滚烫挣扎",
-    "cover": "https://p2.music.126.net/Vlig8PrvN5bLbnlLyCx6lw==/109951172559858014.jpg"
-  },
-  {
-    "id": "18621225518",
-    "name": "重低音| 强节奏嗨翻你的每个细胞【Phonk】",
-    "cover": "https://p2.music.126.net/32vdmA5Sq804Wt3Pr8I8Yw==/109951174323534686.jpg"
-  },
-  {
-    "id": "18216702624",
-    "name": "古早韩流狂欢｜上古KPOP蹦迪曲",
-    "cover": "https://p2.music.126.net/m0E-0idZaLWLdeL9DGB5FQ==/109951173692980138.jpg"
+    "id": "18352717083",
+    "name": "低保真Lo-Fi｜我想回家睡觉做个长梦.",
+    "cover": "https://p2.music.126.net/LREO9lGKltLH2i52FG8aRQ==/109951173892087518.jpg"
   },
   {
     "id": "18310703163",
@@ -400,9 +350,44 @@
     "cover": "https://p2.music.126.net/JzeAl94t5mRChGuKmTVK8A==/109951174042059544.jpg"
   },
   {
-    "id": "18455395141",
-    "name": "Top Barry 全收录 | 从街头发迹的少年腔调",
-    "cover": "https://p1.music.126.net/EfGliWGb4sxcgKDx8XI3PQ==/109951174064446890.jpg"
+    "id": "18618851379",
+    "name": "【推荐Phonk】引擎轰鸣节拍，速度燃起",
+    "cover": "https://p2.music.126.net/KyclKQS80PmWsd65wNI0hA==/109951174319385568.jpg"
+  },
+  {
+    "id": "18469437677",
+    "name": "『车载电音』驾驶慎入| 症状超速",
+    "cover": "https://p1.music.126.net/TlYdp7I3GdOPEZnLtIN0uQ==/109951174232816883.jpg"
+  },
+  {
+    "id": "18695179216",
+    "name": "增强磁场高能量显化好运歌单",
+    "cover": "https://p1.music.126.net/03bfcHi6Bl2CK7msdBx8AQ==/109951172035865953.jpg"
+  },
+  {
+    "id": "18682348713",
+    "name": "高级舒适｜潮流氛围感律动BGM",
+    "cover": "https://p1.music.126.net/4mbg92BpOEEbFxR6vA8i2w==/109951174443914652.jpg"
+  },
+  {
+    "id": "7641135213",
+    "name": "燃向『写作业/刷题/运动』可以听的歌曲",
+    "cover": "https://p2.music.126.net/8HTf_JVE_Bw8AMS_-Wt1yw==/109951172467391583.jpg"
+  },
+  {
+    "id": "18668184280",
+    "name": "欧美电台 诉说人间浪漫私语",
+    "cover": "https://p2.music.126.net/H8Sicw836TuetjIJyMS6-A==/109951174402141865.jpg"
+  },
+  {
+    "id": "17399268201",
+    "name": "戴上耳机『用日系旋律|逃离这个世界吧~』",
+    "cover": "https://p1.music.126.net/WzK1DGOjKRphxROW9JAOJw==/109951172761610964.jpg"
+  },
+  {
+    "id": "17382597107",
+    "name": "中文痛苦说唱天才SASIOVERLXRD的滚烫挣扎",
+    "cover": "https://p2.music.126.net/Vlig8PrvN5bLbnlLyCx6lw==/109951172559858014.jpg"
   },
   {
     "id": "18474255777",
@@ -410,9 +395,29 @@
     "cover": "https://p2.music.126.net/1LFjuBPFs_8pFPRNIBmqsA==/109951174090004557.jpg"
   },
   {
+    "id": "18216702624",
+    "name": "古早韩流狂欢｜上古KPOP蹦迪曲",
+    "cover": "https://p2.music.126.net/m0E-0idZaLWLdeL9DGB5FQ==/109951173692980138.jpg"
+  },
+  {
+    "id": "18455395141",
+    "name": "Top Barry 全收录 | 从街头发迹的少年腔调",
+    "cover": "https://p2.music.126.net/EfGliWGb4sxcgKDx8XI3PQ==/109951174064446890.jpg"
+  },
+  {
+    "id": "18589047157",
+    "name": "顶级潮店必备背景音乐｜超自由的旅行bgm",
+    "cover": "https://p1.music.126.net/RbmO4eN6Yn2W_Ma7i2sflQ==/109951174271694538.jpg"
+  },
+  {
     "id": "17488607911",
     "name": "二游歌曲收录【米哈游】【鸣潮】【舟】...",
-    "cover": "https://p1.music.126.net/OawuM0WZuPf26HCBCkz1tg==/109951173831998516.jpg"
+    "cover": "https://p2.music.126.net/OawuM0WZuPf26HCBCkz1tg==/109951173831998516.jpg"
+  },
+  {
+    "id": "18617705597",
+    "name": "是谁循环到发烫｜刻在DNA的千禧欧美热单",
+    "cover": "https://p2.music.126.net/lhcp_c4dW9KXW_i4FlvDDQ==/109951174322322114.jpg"
   },
   {
     "id": "18520508032",
@@ -420,39 +425,24 @@
     "cover": "https://p2.music.126.net/UovruOOPz2KTJjBxvb3y0Q==/109951174310531294.jpg"
   },
   {
-    "id": "18617705597",
-    "name": "是谁循环到发烫｜刻在DNA的千禧欧美热单",
-    "cover": "https://p1.music.126.net/lhcp_c4dW9KXW_i4FlvDDQ==/109951174322322114.jpg"
-  },
-  {
-    "id": "18553569230",
-    "name": "【嗨曲收录】车载/Funk/慢摇/动感的力量感",
-    "cover": "https://p1.music.126.net/yMU3IaQ5JMNPPohwOqe-2A==/109951174215659013.jpg"
-  },
-  {
-    "id": "18589047157",
-    "name": "顶级潮店必备背景音乐｜超自由的旅行bgm",
-    "cover": "https://p2.music.126.net/RbmO4eN6Yn2W_Ma7i2sflQ==/109951174271694538.jpg"
-  },
-  {
     "id": "18677275931",
     "name": "下雪天循环｜耳机播放一帧帧冬日镜头",
-    "cover": "https://p1.music.126.net/EeE_WMCqVguw1o5VUtMSMA==/109951174414420937.jpg"
+    "cover": "https://p2.music.126.net/EeE_WMCqVguw1o5VUtMSMA==/109951174414420937.jpg"
+  },
+  {
+    "id": "18812228079",
+    "name": "全体迎接天后时代！年末华语女声大赏",
+    "cover": "https://p2.music.126.net/pzHUUC5IYI98ZN6vViVd-g==/109951174560907987.jpg"
   },
   {
     "id": "17429985859",
     "name": "KPOP宝藏节奏合集 | 洗澡/跑步/写作业BGM",
-    "cover": "https://p1.music.126.net/G3YvlS4zYAxI_lmV3XUDXQ==/109951173695232247.jpg"
-  },
-  {
-    "id": "18553049506",
-    "name": "Phonk解压疲惫驾驶，路途遥远嗨曲伴随",
-    "cover": "https://p2.music.126.net/3s8oEZ2ucWMdPO_2EbxJIA==/109951174215042478.jpg"
+    "cover": "https://p2.music.126.net/G3YvlS4zYAxI_lmV3XUDXQ==/109951173695232247.jpg"
   },
   {
     "id": "18474445832",
     "name": "迷幻摇滚｜吉他浮在空气里，接住落叶的节奏",
-    "cover": "https://p1.music.126.net/XUFc1S4FFPVb35zkaBbrRA==/109951174090897750.jpg"
+    "cover": "https://p2.music.126.net/XUFc1S4FFPVb35zkaBbrRA==/109951174090897750.jpg"
   },
   {
     "id": "18541883236",
@@ -462,27 +452,22 @@
   {
     "id": "17979114629",
     "name": "k-pop随舞｜前奏一响谁的DNA又动了",
-    "cover": "https://p2.music.126.net/QAKX5AQMmKfID32NCT6b9w==/109951173254827340.jpg"
+    "cover": "https://p1.music.126.net/QAKX5AQMmKfID32NCT6b9w==/109951173254827340.jpg"
+  },
+  {
+    "id": "18433723172",
+    "name": "【ヨルシカ】高三时光有你陪伴真好~",
+    "cover": "https://p1.music.126.net/p8P43GHEJSZCkGcfUg0BTg==/109951174029682494.jpg"
+  },
+  {
+    "id": "18469065419",
+    "name": "纯音 | 难以言说 无力倾诉",
+    "cover": "https://p1.music.126.net/vjY8NGuRwpAtr7iNj5WipQ==/109951174259185963.jpg"
   },
   {
     "id": "18241772713",
     "name": "江湖｜咪的天，这就是江湖吗",
     "cover": "https://p2.music.126.net/eVGFLDCZp-Vwa8helkOeOA==/109951173789134397.jpg"
-  },
-  {
-    "id": "18497440566",
-    "name": "【开口就醉倒】电子极致人声",
-    "cover": "https://p2.music.126.net/v6QHeIMV-OHLO4ao26_-hQ==/109951174126218249.jpg"
-  },
-  {
-    "id": "18469065419",
-    "name": "纯音 | 难以言说 无力倾诉",
-    "cover": "https://p2.music.126.net/vjY8NGuRwpAtr7iNj5WipQ==/109951174259185963.jpg"
-  },
-  {
-    "id": "18484424214",
-    "name": "超全的phonk合集，一次性听个够",
-    "cover": "https://p2.music.126.net/1Uu6wXVjQaTaUYFB1ZKJag==/109951174159582111.jpg"
   },
   {
     "id": "18610478821",
@@ -492,11 +477,26 @@
   {
     "id": "18584381950",
     "name": "健身听Phonk | 健身必听的Phonk式泵感节奏",
-    "cover": "https://p1.music.126.net/tMYVfJWkplP6kd2vbD1p9A==/109951174264989909.jpg"
+    "cover": "https://p2.music.126.net/tMYVfJWkplP6kd2vbD1p9A==/109951174264989909.jpg"
   },
   {
-    "id": "18603647999",
-    "name": "RAYE领跑！2027年格莱美重点奖项提名名单",
-    "cover": "https://p2.music.126.net/D1bIN2lDNuRoQnxVNSYXNA==/109951174294902437.jpg"
+    "id": "18464908915",
+    "name": "不赶路的晚上，Phonk 低音慢慢陪你开",
+    "cover": "https://p1.music.126.net/4Br7U04qN2x4YWdlEwgvVQ==/109951174072621010.jpg"
+  },
+  {
+    "id": "17512663585",
+    "name": "R&B 降低皮质醇/进入深度睡眠的tips",
+    "cover": "https://p1.music.126.net/ebLyQLhsQs5_BnNjMqk7tw==/109951173352587629.jpg"
+  },
+  {
+    "id": "18552769461",
+    "name": "私藏Funk歌单｜旋律和风景一起流动【驾驶】",
+    "cover": "https://p1.music.126.net/9p5wmr2ZdnFEFArwQwudgQ==/109951174214751502.jpg"
+  },
+  {
+    "id": "18588674207",
+    "name": "华语｜90/00后青春回忆杀 校园流行歌曲",
+    "cover": "https://p1.music.126.net/QvouBmsr1tJJWLRyY3lgxQ==/109951174271214767.jpg"
   }
 ]
